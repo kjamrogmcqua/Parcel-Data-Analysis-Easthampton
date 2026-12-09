@@ -1,3 +1,5 @@
+> **Archived.** This repository is no longer maintained. Parcel work for Easthampton now lives in two private repositories: [Advanced-Parcel-Data-Analysis](https://github.com/kjamrogmcqua/Advanced-Parcel-Data-Analysis) (the parcel base, built from the MassGIS L3 geodatabase, plus buildout, value-per-acre and cost-of-services analyses) and [Easthampton-Tax-Model](https://github.com/kjamrogmcqua/Easthampton-Tax-Model) (Proposition 2½ levy model, parcel tax bills and policy scenarios). Those links work only for people with access; public outputs are published through the Easthampton Housing Coalition website.
+
 # Easthampton Parcel Data Analysis
 
 An R workflow for reading MassGIS Level 3 Assessor parcel geodatabases (.gdb), joining parcel geometry to property assessment data, and producing choropleth maps. Built for Easthampton, MA but adaptable to any Massachusetts municipality.
